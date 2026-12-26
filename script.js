@@ -1,6 +1,5 @@
 const WEBHOOK_URL =
-  "https://bsss.app.n8n.cloud/webhook/resume-analyzer
-";
+  "https://bsss.app.n8n.cloud/webhook/resume-analyzer";
 
 const form = document.getElementById("analyzerForm");
 const button = document.getElementById("analyzeBtn");
